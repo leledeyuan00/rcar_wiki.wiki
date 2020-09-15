@@ -16,7 +16,7 @@
 
     ![finnal submission](https://images.gitee.com/uploads/images/2020/0915/180424_3b417bd6_5414720.png)
 
-5. upload your vedio
+5. upload your video
 
     ![upload](https://images.gitee.com/uploads/images/2020/0915/180439_937e253c_5414720.png)
 
