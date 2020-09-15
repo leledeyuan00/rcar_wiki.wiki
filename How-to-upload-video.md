@@ -2,22 +2,22 @@
 
 1. sign in
 
-    ![sign in](https://github.com/leledeyuan00/rcar_wiki/blob/master/rcar/upload_video/Selection_002.png)
+    ![sign in](https://images.gitee.com/uploads/images/2020/0915/180404_9e8e1a10_5414720.png)
 
 2. click your current Submission(s)
 
-    ![submission](https://github.com/leledeyuan00/rcar_wiki/blob/master/rcar/upload_video/09-15-17-14.png)
+    ![submission](https://images.gitee.com/uploads/images/2020/0915/180415_d50c746c_5414720.png)
 
-3. click final full paper submission
+3. choose your submission
 
-    ![finnal submission](https://github.com/leledeyuan00/rcar_wiki/blob/master/rcar/upload_video/09-15-17-49.png)
+    ![your submission](https://images.gitee.com/uploads/images/2020/0915/180431_8c237adb_5414720.png)
 
-4. choose your submission
+4. click final full paper submission
 
-    ![your submission](https://github.com/leledeyuan00/rcar_wiki/blob/master/rcar/upload_video/09-15-17-55.png)
+    ![finnal submission](https://images.gitee.com/uploads/images/2020/0915/180424_3b417bd6_5414720.png)
 
 5. upload your vedio
 
-    ![upload](https://github.com/leledeyuan00/rcar_wiki/blob/master/rcar/upload_video/09-15-17-47.png)
+    ![upload](https://images.gitee.com/uploads/images/2020/0915/180439_937e253c_5414720.png)
 
 ### Note if your video less than 50MB, you can upload video by button directly, otherwise, you should write your url in bottom textbox. 
