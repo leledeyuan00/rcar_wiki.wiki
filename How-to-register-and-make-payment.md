@@ -13,10 +13,10 @@
    
    ![Rigistrate](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/1.png)
 
-   or authors can register by login in
+  or authors can start to register by login to softconf site
 
    ![Authos_registrate](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/2.png)
-3. Fill in your profile in below texboxs. `* is mandatory`  
+3. Fill in your profile in below text-boxes. `* is mandatory`  
    ![fill in](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/3.png)
 
    Then click `Continue` to next `Payment` step
