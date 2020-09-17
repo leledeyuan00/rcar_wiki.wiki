@@ -13,7 +13,7 @@
    
    ![Rigistrate](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/1.png)
 
-   or authors can registrate by login in
+   or authors can register by login in
 
    ![Authos_registrate](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/2.png)
 3. Fill in your profile in below texboxs. `* is mandatory`  
