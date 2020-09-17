@@ -28,7 +28,7 @@
 
 1. Choose item you need to pay for
 
-   **Note:** if your paper more than **6** pages, you need pay for extra pages than 6.
+   **Note:** if your paper has more than **6** pages, you also need to pay for the extra pages 
 
    ![item page](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/5.png)
 
@@ -36,13 +36,13 @@
 
 2. Checkout your bill
 
-   Here a Payment information will be shown. And a transaction ID is generated. 
+   Here a Payment information will be shown. And a transaction ID will be generated.
 
    Click `Pay Now`
 
    ![checkout page](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/6.png)
 
-   > You will receive a bill email about this transaction.
+   > You will receive a notification mail about this transaction.
 
 3. Using your PayPal account to pay.
 
@@ -55,7 +55,7 @@
    ![Payforthis](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/8.png)
 
 
-5. Pay successful
+5. Paid successfully
 
    ![success](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/9.png)
 
@@ -65,7 +65,7 @@
 
    ![relogin](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/10.png)
 
-2. click `Processed payment archive`
+2. Click `Processed payment archive`
 
    ![check](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/11.png)
 
