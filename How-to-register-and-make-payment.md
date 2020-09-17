@@ -1,17 +1,15 @@
-# How to Registration and Payment for IEEE-RCAR2020
-
 ## Contents
 
-- [How to Registrate](#Rigistration)
+- [How to register](#Rigistration)
 
-- [How to Payment](#Payment)
+- [How to payment](#Payment)
 
 - [Confirm whether the payment is successful](#Confirm)
 
-## Rigistration 
+## Register 
 
-1. visit [IEEE-RCAR2020](www.softconf.com/j/rcar2020)
-2. Rigistrate
+1. Visit [IEEE-RCAR2020](www.softconf.com/j/rcar2020)
+2. Finish the registration procedure
    
    ![Rigistrate](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/1.png)
 
@@ -63,7 +61,7 @@
 
 ## Confirm
 
-1. Login in by your passcode
+1. Login with your passcode
 
    ![relogin](https://gitee.com/dayuanc/rcar_wiki/raw/master/rcar/rcar_pay/10.png)
 
