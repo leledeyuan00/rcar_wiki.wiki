@@ -12,6 +12,6 @@
 
 > - Due to current situation of COVID-2019, the committee of RCAR 2020 has determined to change the conference to be a virtual one. The registration site and the schedule of the online conference will be announced on [the homepage](http://www.ieee-rcar.org/#/) soon.
 
-### 3. How to invoice?
+### 3. How to get an invoice?
 
 > - The committee will issue an invoice for you after the meeting.
