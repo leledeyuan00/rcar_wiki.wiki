@@ -6,4 +6,4 @@
 
 ### 1. Can I revise the author and author unit of the conference paper?
 
-> - It can be revised before the formal start of the meeting. If necessary, please submit the conference paper ID, the author to be added, the author's unit and the author's email address to the wechat group, which will be handled by conference staff.
+> - It can be revised before the formal start of the meeting. If necessary, please submit the conference paper ID, the author to be added, the author's unit and the author's email address to the wechat group, which will be handled by conference staff.[QR_code](https://github.com/leledeyuan00/rcar_wiki/blob/master/rcar/QR_code.jpg)
