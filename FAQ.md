@@ -1,4 +1,3 @@
-![logo](https://raw.githubusercontent.com/leledeyuan00/rcar_wiki/master/rcar/voov_meeting/logo.png)
 
 - [How to upload your vedio](https://github.com/leledeyuan00/rcar_wiki/wiki/How-to-upload-video)
 
@@ -18,3 +17,5 @@
 ### 3. How to get an invoice?
 
 > - The committee will issue an invoice for you after the meeting.
+
+![logo](https://raw.githubusercontent.com/leledeyuan00/rcar_wiki/master/rcar/voov_meeting/logo.png)
