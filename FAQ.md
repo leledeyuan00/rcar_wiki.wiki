@@ -3,6 +3,8 @@
 
 - [How to Register and Pay](https://github.com/leledeyuan00/rcar_wiki/wiki/How-to-register-and-make-payment)
 
+- [How to use VooV Meeting](https://github.com/leledeyuan00/rcar_wiki/wiki/How-to-Use-VooV-Meeting)
+
 
 ### 1. Can I revise the author and author unit of the conference paper?
 
