@@ -5,6 +5,8 @@
 
 - [How to use VooV Meeting](https://github.com/leledeyuan00/rcar_wiki/wiki/How-to-Use-VooV-Meeting)
 
+- [How to download Invitation and Invoice](https://github.com/leledeyuan00/rcar_wiki/wiki/How-to-download-Invitation-and-Invoice)
+
 
 ### 1. Can I revise the author and author unit of the conference paper?
 
