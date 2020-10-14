@@ -1,3 +1,5 @@
+![logo](https://raw.githubusercontent.com/leledeyuan00/rcar_wiki/master/rcar/voov_meeting/logo.png)
+
 1. Visit softconf RCAR2020
 
     [Click here to visit rcar2020 softconf](http://www.softconf.com/j/rcar2020/)
